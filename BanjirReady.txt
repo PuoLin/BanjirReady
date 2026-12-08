@@ -1,2 +1,5 @@
 SDG 11+13
 
+2APi: weather and map
+map: OpenStreetMap (Nominatim Geocoding API + Leaflet.js Map)
+weather: ?
