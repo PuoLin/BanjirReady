@@ -1,0 +1,8 @@
+SDG 11+13
+
+2API: weather and map
+1. map: Geoapify Geocoding API + Leaflet.js Map
+2. nutrition information https://serpapi.com/google-nutrition-information
+
+workspace link: https://prod.liveshare.vsengsaas.visualstudio.com/join?7883F02544AB57E1F0C155F6021C8771896D
+GitHub link: https://github.com/PuoLin/FoodBridge.git
