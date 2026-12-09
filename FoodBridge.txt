@@ -5,4 +5,4 @@ SDG 11+13
 2. nutrition information https://serpapi.com/google-nutrition-information
 
 workspace link: https://prod.liveshare.vsengsaas.visualstudio.com/join?7883F02544AB57E1F0C155F6021C8771896D
-GitHub link: https://github.com/PuoLin/BanjirReady.git
+GitHub link: https://github.com/PuoLin/FoodBridge.git
